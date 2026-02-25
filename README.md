@@ -14,3 +14,8 @@ npm install
 npx playwright install chromium
 npm test
 ```
+
+## Notes
+
+- If your network cannot reach Walmart staging, the test is marked as skipped with
+  a clear "Staging URL is blocked" reason.
